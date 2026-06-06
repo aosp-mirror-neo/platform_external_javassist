@@ -14,8 +14,9 @@ third_party {
   }
   homepage: "https://www.javassist.org/"
   identifier {
-    type: "Archive"
-    value: "https://github.com/jboss-javassist/javassist/archive/rel_3_30_2_ga.tar.gz"
-    version: "rel_3_30_2_ga"
+    type: "Git"
+    value: "https://github.com/jboss-javassist/javassist.git"
+    version: "9ad05535d365fe5e39b221ed59516eaceb7e37ad"
+    closest_version: "rel_3_30_2_ga"
   }
 }
